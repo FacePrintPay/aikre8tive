@@ -1,78 +1,13 @@
 # aikre8tive
 
-- 1basher.sh
-- package-lock.json
-- package.json
-- planetary_crawl_inject_loop.sh
-- run.sh
-- secure_github_auth.sh
-- sovereign_launch.sh
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- .vercel/project.json
-- agents/Recon.py
-- api/core.py
-- api/dwarfs.py
-- api/gateway.py
-- api/giants.py
-- api/health.py
-- api/moons.py
-- api/relay.py
-- backend/agents/Callisto.py
-- backend/agents/Ceres.py
-- backend/agents/Charon.py
-- backend/agents/Deimos.py
-- backend/agents/Earth.py
-- backend/agents/Enceladus.py
-- backend/agents/Eris.py
-- backend/agents/Europa.py
-- backend/agents/Ganymede.py
-- backend/agents/Haumea.py
-- backend/agents/Io.py
-- backend/agents/Jupiter.py
-- backend/agents/Luna.py
-- backend/agents/Makemake.py
-- backend/agents/Mars.py
-- backend/agents/Mercury.py
-- backend/agents/Neptune.py
-- backend/agents/Phobos.py
-- backend/agents/Pluto.py
-- backend/agents/Saturn.py
-- backend/agents/Sun.py
-- backend/agents/Titan.py
-- backend/agents/Triton.py
-- backend/agents/Uranus.py
-- backend/agents/Venus.py
-- backend/agents/__init__.py
-- config/deployment_config.json
-- config/system_config.json
-- config/whisper_config.json
-- cpp_gateway/run_gateway.sh
-- cpp_gateway/stop_gateway.sh
-- gateway_py/main.py
-- gateway_py/run.sh
-- logs/agent_health_report.json
-- prompts/aios_core.md
-- scripts/1Basher.sh
-- scripts/PRO1_basher.sh
-- scripts/agent_health_check.py
-- scripts/aios_bootstrap.sh
-- scripts/launch_agents.sh
-- scripts/run_all_apps.sh
-- scripts/test_agents.sh
-- scripts/vercel_secrets_sync.sh
-- scripts/verse_dna_sync.sh
-- sync/chronos.py
-- sync/whisper_sync.py
-- sync/data/Earth.json
-- sync/data/Jupiter.json
-- sync/data/Mars.json
-- sync/data/Mercury.json
-- sync/data/Neptune.json
-- sync/data/Pluto.json
-- sync/data/Saturn.json
-- sync/data/Sun.json
-- sync/data/Uranus.json
-- sync/data/Venus.json
-- tests/test.sh
+**Sovereign AIOS Node** • `FacePrintPay/aikre8tive` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_2_DOMAIN_ENGINES` — Backend compute, FastAPI microservice & sovereign engine.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=aikre8tive&repo=FacePrintPay/aikre8tive)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=aikre8tive&repo=FacePrintPay/aikre8tive)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/aikre8tive_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (108 Files)
+`{"Python": 38, "HTML": 6, "SQL": 1, "Shell": 17}`
