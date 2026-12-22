@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/aikre8tive",
+  "stack": [
+    ".py(38)",
+    ".json(21)",
+    ".sh(19)",
+    ".html(8)"
+  ],
+  "what_it_does": "This is the core deployment stack for FacePrintPay, a module of the larger AiKre8tive ecosystem \u2014 enabling secure, biometric-authenticated access to AI systems, avatars, documents, payments, and agents.",
+  "file_count": 119,
+  "gh_pages_url": "https://faceprintpay.github.io/aikre8tive/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/downloads/AiKre8tive/SMOKING_GUN_EVIDENCE_20251221_084857/EVIDENCE_INDEX.md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/MASTER_INDEX (3).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/artifacts/SovereignAI/recorn/README (9).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/scans/20251221_033550/REPORT (2).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_034828/scans/20251221_033804/SYSTEM_REPORT (2).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_041241/deployment/legal/PRIVACY (1).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_041241/deployment/legal/TERMS (1).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_041406/deployment/SUCCESS (2).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_041406/deployment/legal/TERMS (2).md",
+    "recovered://ALL-FILES/downloads/AiKre8tive/SystemSync/20251221_042935/MASTER_INDEX (4).md"
+  ],
+  "synced_at": "2026-12-21T21:16:06.460193"
+}
