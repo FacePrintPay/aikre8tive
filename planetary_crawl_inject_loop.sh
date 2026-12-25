@@ -18,5 +18,3 @@ while true; do
   echo "⏳ No match yet. Retrying in 1 hour..."
   # real compute cycle execution
 done
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=planetary_crawl_inject_loop.sh
